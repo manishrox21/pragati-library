@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PRAGATI LIBRARY - शांत और सुविधाजनक अध्ययन वातावरण। लाइब्रेरी की सुविधाएँ, फोटो और संपर्क जानकारी यहाँ देखें।">
+  <meta name="theme-color" content="#176b45">
+  <title>PRAGATI LIBRARY | Study Space</title>
+  <style>
+    :root{--green:#176b45;--green2:#228b5b;--mint:#eaf6ef;--ink:#17251d;--muted:#65736b;--white:#fff;--gold:#e8b84a}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fbfdfb;line-height:1.6}
+    a{text-decoration:none;color:inherit}
+    .topbar{background:#104b32;color:#eaf6ef;text-align:center;padding:8px 14px;font-size:13px}
+    header{position:sticky;top:0;z-index:10;background:#fff;box-shadow:0 3px 18px #173c2810}
+    .nav{max-width:1120px;margin:auto;padding:13px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--green);letter-spacing:.4px}
+    .logo{width:42px;height:42px;border-radius:13px;background:var(--green);color:white;display:grid;place-items:center;font-size:22px}
+    .brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:1.5px;font-weight:600}
+    nav{display:flex;align-items:center;gap:22px;font-size:14px;font-weight:600}
+    nav a:hover{color:var(--green2)}
+    .menu{display:none;border:0;background:var(--mint);color:var(--green);padding:9px 12px;border-radius:9px;font-size:20px}
+    .hero{background:linear-gradient(105deg,#0e4a31ed,#176b45d9),url('https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1800&q=85') center/cover;color:#fff}
+    .hero-inner{max-width:1120px;margin:auto;padding:78px 20px 82px;display:grid;grid-template-columns:1.15fr .85fr;gap:35px;align-items:center}
+    .eyebrow{display:inline-block;border:1px solid #ffffff66;background:#ffffff14;padding:7px 13px;border-radius:30px;font-size:12px;letter-spacing:1px;margin-bottom:18px}
+    h1{font-size:clamp(34px,5vw,58px);line-height:1.12;margin-bottom:18px}
+    .hero p{color:#e2f2e8;max-width:570px;font-size:17px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}
+    .btn{display:inline-block;padding:12px 20px;border-radius:9px;font-weight:700;font-size:14px}
+    .btn-light{background:#fff;color:var(--green)}
+    .btn-outline{border:1px solid #ffffffa8;color:#fff}
+    .hero-note{background:#ffffff16;border:1px solid #ffffff35;padding:25px;border-radius:18px;backdrop-filter:blur(4px)}
+    .hero-note strong{display:block;font-size:20px;margin-bottom:9px}
+    .hero-note p{font-size:14px}
+    section{padding:68px 20px}
+    .wrap{max-width:1120px;margin:auto}
+    .section-head{text-align:center;max-width:680px;margin:0 auto 35px}
+    .kicker{color:var(--green2);font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+    h2{font-size:clamp(26px,3.5vw,36px);margin:8px 0 10px;color:#183c2a}
+    .section-head p,.muted{color:var(--muted)}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+    .about-photo{width:100%;height:340px;object-fit:cover;border-radius:18px;box-shadow:0 12px 35px #173c2818}
+    .about-copy p{color:var(--muted);margin:12px 0}
+    .points{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+    .point{background:var(--mint);padding:13px;border-radius:10px;font-weight:700;color:#22563b;font-size:14px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:white;border:1px solid #e6eee8;border-radius:15px;padding:23px;box-shadow:0 7px 24px #173c2808}
+    .ico{width:44px;height:44px;background:var(--mint);border-radius:12px;display:grid;place-items:center;font-size:22px;margin-bottom:14px}
+    .card h3{font-size:17px;margin-bottom:7px;color:#214a33}
+    .card p{font-size:14px;color:var(--muted)}
+    .gallery{background:#f0f7f2}
+    .photos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .photos img{width:100%;height:220px;object-fit:cover;border-radius:13px}
+    .demo{font-size:12px;color:#738077;text-align:center;margin-top:12px}
+    .admission{background:linear-gradient(120deg,#155b3b,#238657);color:#fff;text-align:center}
+    .admission h2{color:#fff}.admission p{color:#e4f4e9;max-width:650px;margin:0 auto 20px}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    .contact-box{background:white;border:1px solid #e6eee8;border-radius:15px;padding:25px}
+    .contact-line{padding:12px 0;border-bottom:1px solid #edf1ee}
+    .contact-line:last-child{border:0}
+    .contact-line b{display:block;color:#24583a;font-size:13px}
+    .contact-line a{color:var(--green2);overflow-wrap:anywhere}
+    .note{background:#fff8e8;border-left:4px solid var(--gold);padding:13px 15px;border-radius:7px;color:#66552f;font-size:13px;margin-top:16px}
+    footer{background:#103d2a;color:#d9e9df;padding:25px 20px;text-align:center;font-size:13px}
+    footer a{color:#fff}
+    @media(max-width:760px){
+      .menu{display:block}nav{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;padding:18px 22px;box-shadow:0 10px 18px #173c2812;flex-direction:column;align-items:flex-start}
+      nav.open{display:flex}.hero-inner,.about-grid,.contact-grid{grid-template-columns:1fr}
+      .hero-inner{padding:58px 20px}.hero-note{max-width:520px}
+      .cards{grid-template-columns:1fr 1fr}.photos{grid-template-columns:1fr 1fr}
+      .photos img{height:160px}.about-photo{height:250px}
+    }
+    @media(max-width:430px){.cards{grid-template-columns:1fr}.points{grid-template-columns:1fr 1fr}.brand{font-size:14px}}
+  </style>
+</head>
+<body>
+  <div class="topbar">PRAGATI LIBRARY · आपका अध्ययन, आपका लक्ष्य</div>
+  <header>
+    <div class="nav">
+      <a class="brand" href="#home"><span class="logo">P</span><span>PRAGATI LIBRARY<small>LEARN • FOCUS • GROW</small></span></a>
+      <button class="menu" aria-label="मेन्यू खोलें" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+      <nav>
+        <a href="#home">Home</a><a href="#about">About</a><a href="#facilities">Facilities</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div>
+          <span class="eyebrow">A BETTER PLACE TO STUDY</span>
+          <h1>आपकी मेहनत को मिले<br>एक सही माहौल।</h1>
+          <p>PRAGATI LIBRARY में अपने लक्ष्य पर ध्यान दें और पढ़ाई के लिए एक शांत, सकारात्मक वातावरण पाएँ।</p>
+          <div class="actions"><a class="btn btn-light" href="#contact">संपर्क करें</a><a class="btn btn-outline" href="#about">लाइब्रेरी के बारे में</a></div>
+        </div>
+        <div class="hero-note"><strong>आज की पढ़ाई, कल की सफलता।</strong><p>नियमित अभ्यास, धैर्य और सही दिशा—आपके लक्ष्य की ओर हर दिन एक कदम।</p></div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap about-grid">
+        <img class="about-photo" src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1000&q=85" alt="लाइब्रेरी में किताबों की अलमारियाँ">
+        <div class="about-copy"><span class="kicker">About us</span><h2>PRAGATI LIBRARY के बारे में</h2>
+          <p>PRAGATI LIBRARY विद्यार्थियों के लिए अध्ययन-केंद्रित स्थान है। हमारा उद्देश्य पढ़ाई के लिए एक व्यवस्थित और सकारात्मक माहौल उपलब्ध कराना है।</p>
+          <p>लाइब्रेरी की वास्तविक सुविधाओं, नियमों और समय-सारणी की जानकारी जल्द यहाँ जोड़ी जाएगी।</p>
+          <div class="points"><div class="point">📚 अध्ययन का माहौल</div><div class="point">🎯 लक्ष्य पर फोकस</div><div class="point">🤝 सहयोगी वातावरण</div><div class="point">🌱 प्रगति की ओर</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="facilities" style="background:#f7faf7">
+      <div class="wrap"><div class="section-head"><span class="kicker">What we offer</span><h2>हमारी सुविधाएँ</h2><p>यह शुरुआती वेबसाइट का नमूना सेक्शन है। लाइब्रेरी की पुष्टि की गई सुविधाएँ मिलने पर इसे अपडेट करेंगे।</p></div>
+        <div class="cards">
+          <article class="card"><div class="ico">🪑</div><h3>Study Seating</h3><p>बैठने की व्यवस्था से जुड़ी सही जानकारी जल्द जोड़ी जाएगी।</p></article>
+          <article class="card"><div class="ico">🤫</div><h3>शांत वातावरण</h3><p>अध्ययन के अनुकूल वातावरण की जानकारी यहाँ दिखाई जाएगी।</p></article>
+          <article class="card"><div class="ico">💡</div><h3>Study Support</h3><p>उपलब्ध अध्ययन सुविधाओं का विवरण मालिक से पुष्टि के बाद जोड़ा जाएगा।</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+      <div class="wrap"><div class="section-head"><span class="kicker">Photo gallery</span><h2>लाइब्रेरी की झलकियाँ</h2><p>यहाँ लाइब्रेरी की असली तस्वीरें लगाई जाएँगी, ताकि विद्यार्थी जगह को देख सकें।</p></div>
+        <div class="photos">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=700&q=80" alt="डेमो लाइब्रेरी फोटो">
+          <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=700&q=80" alt="डेमो पुस्तकालय फोटो">
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=700&q=80" alt="डेमो अध्ययन स्थान">
+        </div>
+        <p class="demo">नोट: ये केवल डेमो तस्वीरें हैं, PRAGATI LIBRARY की वास्तविक तस्वीरें नहीं।</p>
+      </div>
+    </section>
+
+    <section class="admission">
+      <div class="wrap"><span class="kicker" style="color:#d6f0df">JOIN US</span><h2>अपने लक्ष्य की तैयारी शुरू करें</h2><p>लाइब्रेरी में प्रवेश, सीट की उपलब्धता, फीस और नियमों की जानकारी के लिए सीधे संपर्क करें।</p><a class="btn btn-light" href="mailto:Pragatilibrary2026@gmail.com?subject=Pragati%20Library%20Enquiry">ईमेल से पूछताछ करें</a></div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap"><div class="section-head"><span class="kicker">Get in touch</span><h2>संपर्क करें</h2><p>सही पता, फोन नंबर और समय मिलने पर इस सेक्शन को पूरा कर देंगे।</p></div>
+        <div class="contact-grid">
+          <div class="contact-box">
+            <div class="contact-line"><b>ईमेल</b><a href="mailto:Pragatilibrary2026@gmail.com">Pragatilibrary2026@gmail.com</a></div>
+            <div class="contact-line"><b>पता</b><span class="muted">लाइब्रेरी का पूरा पता जल्द जोड़ा जाएगा।</span></div>
+            <div class="contact-line"><b>फोन / WhatsApp</b><span class="muted">नंबर जल्द जोड़ा जाएगा।</span></div>
+            <div class="contact-line"><b>खुलने का समय</b><span class="muted">समय-सारणी जल्द जोड़ी जाएगी।</span></div>
+          </div>
+          <div class="contact-box"><h3 style="color:#24583a;margin-bottom:10px">PRAGATI LIBRARY</h3><p class="muted">हमसे ईमेल के माध्यम से संपर्क करें। आपका संदेश लाइब्रेरी के आधिकारिक ईमेल पते पर भेजा जाएगा।</p><div class="actions"><a class="btn" style="background:var(--green);color:white" href="mailto:Pragatilibrary2026@gmail.com">✉ Email Us</a></div><div class="note">वेबसाइट पर प्रकाशित करने से पहले मालिक से पता, फोन नंबर, फीस, समय और सभी सुविधाओं की पुष्टि कर लें।</div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>© <span id="year"></span> PRAGATI LIBRARY. All rights reserved.<br><span style="opacity:.8">Learn • Focus • Grow</span></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.querySelector('nav').classList.remove('open')));</script>
+</body>
+</html>
